@@ -1,0 +1,5 @@
+# Build output and Visual Studio files (rebuilt automatically)
+bin/
+obj/
+.vs/
+*.user
